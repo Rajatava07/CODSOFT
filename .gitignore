@@ -1,0 +1,19 @@
+# Compiled class files
+*.class
+
+# Runtime-generated data files
+*.ser
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
